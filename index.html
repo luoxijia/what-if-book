@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What If… | Digital Picture Book</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>What If…</h1>
+        <p>Interactive Digital Picture Book</p>
+        <p class="author">Written & Illustrated by LUOXIJIA</p>
+    </header>
+
+    <main class="reader">
+        <div id="book"></div>
+    </main>
+
+    <div class="controls">
+        <button id="first">↞</button>
+        <button id="prev">←</button>
+
+        <span id="page-number">Cover</span>
+
+        <button id="next">→</button>
+        <button id="fullscreen">⛶</button>
+    </div>
+
+    <p class="instruction">
+        페이지를 클릭하거나 드래그하여 넘겨 보세요.
+    </p>
+
+    <footer>
+        © 2026 LUOXIJIA · What If…
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
